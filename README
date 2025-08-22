@@ -1,0 +1,13 @@
+Nasm++是一款帮助您编写汇编程序的软件，使其更具可读性
+您可以如以下使用它
+nasm++ @您的源文件 -o @您想要输出的地址
+例如:nasm++ ForExampleCode.asmpp -o ForExampleCode.bin或nasm++ ForExampleCode.asmpp -o ForExampleCode.asm
+前者可以将您的源文件编译为bin文件,后者可以将它编译为asm文件
+关于编写:您可以查看示例代码
+
+The nasm++ is a software that helps you write assembly programs to make them more readable
+You can use it as follows
+Nasm++ @your_source_file -o @the_address_you_want_to_output
+For example: "nasm++ ForExemplarCode.ampp -o ForExemplarCode.bin" or "nasm++ ForExemplarCode.ampp -o ForExemplarCode.asm"
+The former can compile your source files into bin files, while the latter can compile them into asm files
+About Writing: You can check the example code

@@ -1,0 +1,27 @@
+include[@asm文件@];
+loading[@地址@];
+set_str[@名称@] @数据@;
+set_number_@类型(_8,_16,_32,_64)@[@名称@] @数据@;
+find[@寄存器@]地址;
+codepackage[@名称@]{@代码@};
+usecodepackage[@名称@];
+compilation[@代码@];
+if[@名称@](@表达式@){@代码@};
+else[@名称@]{@代码@};
+calculation["@表达式@"];
+while(@表达式@){@代码@};
+  在大括号包含的代码中需要在";"后加上"#"
+
+including[@asmfile@];
+loading[@address@];
+set_str[@Name@] @Data@;
+set_number_@type(_8,_16,_32,_64)@[@name@] @data@;
+find[@register@]address;
+codepackage[@Name@]{@Code@};
+usecodepackage[@name@];
+compilation[@code@];
+if[@Name@](@Expression@){@Code@};
+else[@Name@]{@Code@};
+calculation["@expression@"];
+while(@expression@){@code@};
+  Add "#" after ";" in the code enclosed in curly braces
